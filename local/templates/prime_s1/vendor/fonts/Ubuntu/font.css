@@ -1,0 +1,55 @@
+@font-face {
+    font-family: "Ubuntu";
+    font-display: block;
+    font-style: normal;
+    font-weight: 400;
+    src: local('Ubuntu'),
+         local('Ubuntu-Regular'),
+         url("UbuntuRegular/UbuntuRegular.woff2") format("woff2"),
+         url("UbuntuRegular/UbuntuRegular.woff") format("woff"),
+         url("UbuntuRegular/UbuntuRegular.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Ubuntu";
+    font-display: block;
+    font-style: italic;
+    font-weight: 400;
+    src: local('Ubuntu Italic'),
+         local('Ubuntu-Italic'),
+         url("UbuntuItalic/UbuntuItalic.woff2") format("woff2"),
+         url("UbuntuItalic/UbuntuItalic.woff") format("woff"),
+         url("UbuntuItalic/UbuntuItalic.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Ubuntu";
+    font-display: block;
+    font-style: normal;
+    font-weight: 300;
+    src: local('Ubuntu Light'),
+         local('Ubuntu-Light'),
+         url("UbuntuLight/UbuntuLight.woff2") format("woff2"),
+         url("UbuntuLight/UbuntuLight.woff") format("woff"),
+         url("UbuntuLight/UbuntuLight.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Ubuntu";
+    font-display: block;
+    font-style: normal;
+    font-weight: 500;
+    src: local('Ubuntu Semibold'),
+         local('Ubuntu-Semibold'),
+         url("UbuntuSemiBold/UbuntuSemiBold.woff2") format("woff2"),
+         url("UbuntuSemiBold/UbuntuSemiBold.woff") format("woff"),
+         url("UbuntuSemiBold/UbuntuSemiBold.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Ubuntu";
+    font-display: block;
+    font-style: normal;
+    font-weight: 700;
+    src: local('Ubuntu Bold'),
+         local('Ubuntu-Bold'),
+         url("UbuntuBold/UbuntuBold.woff2") format("woff2"),
+         url("UbuntuBold/UbuntuBold.woff") format("woff"),
+         url("UbuntuBold/UbuntuBold.ttf") format("truetype");
+}

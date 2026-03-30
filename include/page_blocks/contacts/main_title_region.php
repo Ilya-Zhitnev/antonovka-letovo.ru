@@ -1,0 +1,1 @@
+Офис в #LOCATION_NAME_GENITIVE#

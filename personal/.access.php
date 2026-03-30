@@ -1,0 +1,13 @@
+<?
+$PERM["me"]["6"]="R";
+$PERM["polls"]["6"]="R";
+$PERM["polls"]["*"]="D";
+$PERM["pass"]["6"]="R";
+$PERM["pass"]["*"]="D";
+$PERM["meetings"]["6"]="R";
+$PERM["meetings"]["*"]="D";
+$PERM["info"]["6"]="R";
+$PERM["info"]["*"]="D";
+$PERM["appeal"]["6"]="R";
+$PERM["appeal"]["*"]="D";
+?>

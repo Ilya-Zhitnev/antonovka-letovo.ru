@@ -1,0 +1,25 @@
+<?php
+$MESS['AUTH_LOGIN_BUTTON'] = 'Enter';
+$MESS['AUTH_LOGIN'] = 'E-mail';
+$MESS['AUTH_PASSWORD'] = 'Password';
+$MESS['AUTH_REMEMBER_ME'] = 'Remember me on this computer';
+$MESS['AUTH_FORGOT_PASSWORD_2'] = 'Forgot your password?';
+$MESS['AUTH_REGISTER'] = 'Registration';
+$MESS['AUTH_LOGOUT_BUTTON'] = 'Go out';
+$MESS['AUTH_PROFILE'] = 'To your personal account';
+$MESS['AUTH_A_INTERNAL'] = 'Built-in authorization';
+$MESS['AUTH_A_OPENID'] = 'OpenID';
+$MESS['AUTH_OPENID'] = 'OpenID';
+$MESS['AUTH_A_LIVEID'] = 'LiveID';
+$MESS['AUTH_LIVEID_LOGIN'] = 'Log In';
+$MESS['AUTH_CAPTCHA_PROMT'] = 'Enter a word in the picture';
+$MESS['AUTH_REMEMBER_SHORT'] = 'Remember me';
+$MESS['socserv_as_user_form'] = 'Log in as a user:';
+$MESS['AUTH_SECURE_NOTE'] = 'Before submitting the authorization form, the password will be encrypted in the browser. This will avoid sending the password in plain text.';
+$MESS['AUTH_NONSECURE_NOTE'] = 'The password will be sent in plain text. Enable JavaScript in your browser to encrypt your password before sending it.';
+$MESS['auth_form_comp_otp'] = 'One-time password:';
+$MESS['auth_form_comp_otp_remember_title'] = 'Remember the code on this computer';
+$MESS['auth_form_comp_otp_remember'] = 'Remember the code';
+$MESS['auth_form_comp_auth'] = 'Authorization';
+$MESS['auth_form_reg_and_forgot_text'] = 'If you can\'t log in, try restoring <a href="#FORGOT_PASSWORD_URL#">your password </a>. If you do not have an account on the site, you can <a href="#REGISTER_URL#">register </a>.';
+$MESS['authorized_text'] = 'You logged in under the name <a href="#PROFILE_URL#">#USER_NAME# </a>. Now you can go to your personal account or just close this window.';

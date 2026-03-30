@@ -1,0 +1,25 @@
+<?php
+$MESS['AUTH_LOGIN_BUTTON'] = 'Кіру';
+$MESS['AUTH_LOGIN'] = 'E-mail';
+$MESS['AUTH_PASSWORD'] = 'Пароль';
+$MESS['AUTH_REMEMBER_ME'] = 'Осы компьютерде Мені есте са?тау';
+$MESS['AUTH_FORGOT_PASSWORD_2'] = '??пия с?зді ?мытты?ыз ба?';
+$MESS['AUTH_REGISTER'] = 'Тіркеу';
+$MESS['AUTH_LOGOUT_BUTTON'] = 'Шы?у';
+$MESS['AUTH_PROFILE'] = 'Жеке кабинетке';
+$MESS['AUTH_A_INTERNAL'] = 'Кірістірілген авторландыру';
+$MESS['AUTH_A_OPENID'] = 'OpenID';
+$MESS['AUTH_OPENID'] = 'OpenID';
+$MESS['AUTH_A_LIVEID'] = 'LiveID';
+$MESS['AUTH_LIVEID_LOGIN'] = 'Log In';
+$MESS['AUTH_CAPTCHA_PROMT'] = 'Суретте с?зді енгізі?із';
+$MESS['AUTH_REMEMBER_SHORT'] = 'Мені есте са?тау';
+$MESS['socserv_as_user_form'] = 'Пайдаланушы ретінде кіру:';
+$MESS['AUTH_SECURE_NOTE'] = 'Авторизация нысанын жіберер алдында пароль браузерде шифрланады. Б?л ??пия с?зді ашы? т?рде жіберуге жол бермеуге м?мкіндік береді.';
+$MESS['AUTH_NONSECURE_NOTE'] = '??пия с?з ашы? т?рде жіберіледі. Жіберу алдында ??пия с?зді шифрлау ?шін браузерде JavaScript ?осы?ыз.';
+$MESS['auth_form_comp_otp'] = 'Бір реттік пароль:';
+$MESS['auth_form_comp_otp_remember_title'] = 'Осы компьютерде кодты есте са?тау';
+$MESS['auth_form_comp_otp_remember'] = 'Кодты есте са?тау';
+$MESS['auth_form_comp_auth'] = 'Авторизация';
+$MESS['auth_form_reg_and_forgot_text'] = 'Егер авторлану м?мкін болмаса, <a href="#FORGOT_PASSWORD_URL#">??пия с?зді ?алпына келтіруге тырысы?ыз </a>. Егер сізде сайтта тіркелгі болмаса, онда сіз <a href="#REGISTER_URL#">тіркеле </a>аласыз .';
+$MESS['authorized_text'] = 'Сіз <a href="#PROFILE_URL#">#USER_NAME# атымен авторлады?ыз </a>. Енді сіз жеке кабинетке немесе осы терезені жаба аласыз.';

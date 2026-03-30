@@ -1,0 +1,8 @@
+@font-face {
+    font-family: "Icon Custom";
+    font-display: block;
+    font-style: normal;
+    font-weight: 400;
+    src: url("IconCustom/IconCustom.woff?v1.1.2") format("woff"),
+         url("IconCustom/IconCustom.ttf?v1.1.2") format("truetype");
+}

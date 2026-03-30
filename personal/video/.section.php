@@ -1,0 +1,6 @@
+<?
+$sSectionName = "Видеонаблюдение";
+$arDirProperties = array(
+
+);
+?>

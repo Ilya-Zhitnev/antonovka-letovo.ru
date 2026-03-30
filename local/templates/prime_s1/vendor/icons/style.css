@@ -1,0 +1,112 @@
+
+/*
+* https://remixicon.com
+* https://github.com/Remix-Design/RemixIcon
+* Copyright RemixIcon.com
+* Released under the Apache License Version 2.0
+*/
+
+@font-face {
+    font-family: "remixicon";
+    src: url('remixicon.eot?t=1576060286379'); /* IE9*/
+    src: url('remixicon.eot?t=1576060286379#iefix') format('embedded-opentype'), /* IE6-IE8 */
+    url("remixicon.woff2?t=1576060286379") format("woff2"),
+    url("remixicon.woff?t=1576060286379") format("woff"),
+    url('remixicon.ttf?t=1576060286379') format('truetype'), /* chrome, firefox, opera, Safari, Android, iOS 4.2+*/
+    url('remixicon.svg?t=1576060286379#remixicon') format('svg'); /* iOS 4.1- */
+    font-display: swap;
+}
+
+[class^="icon-"], [class*="icon-"] {
+    font-family: 'remixicon' !important;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-mail-unread-line:before { content: "\eddf"; }
+.icon-mail-send-line:before { content: "\edd9"; }
+.icon-send-plane-fill:before { content: "\ef55"; }
+.icon-sip-line:before { content: "\efa7"; }
+.icon-list-check:before { content: "\ed9f"; }
+.icon-double-quotes-l:before { content: "\ebda"; }
+.icon-phone-fill:before { content: "\ee9d"; }
+.icon-phone-line:before { content: "\ee9e"; }
+.icon-shopping-cart-line:before { content: "\ef95"; }
+.icon-map-pin-line:before { content: "\edef"; }
+.icon-camera-off-line:before { content: "\eafe"; }
+.icon-fullscreen-line:before { content: "\ecee"; }
+.icon-equalizer-line:before { content: "\ec14"; }
+.icon-fullscreen-exit-line:before { content: "\ecec"; }
+.icon-more-fill:before { content: "\ee36"; }
+.icon-more-line:before { content: "\ee37"; }
+.icon-menu-line:before { content: "\ee09"; }
+.icon-menu-2-line:before { content: "\ee05"; }
+.icon-function-line:before { content: "\ecf0"; }
+.icon-check-line:before { content: "\eb34"; }
+.icon-close-line:before { content: "\eb52"; }
+.icon-add-line:before { content: "\ea10"; }
+.icon-subtract-line:before { content: "\f004"; }
+.icon-arrow-right-down-line:before { content: "\ea5b"; }
+.icon-arrow-right-line:before { content: "\ea5d"; }
+.icon-arrow-left-line:before { content: "\ea53"; }
+.icon-arrow-up-s-line:before { content: "\ea67"; }
+.icon-arrow-down-s-line:before { content: "\ea41"; }
+.icon-arrow-right-s-line:before { content: "\ea5f"; }
+.icon-arrow-left-s-line:before { content: "\ea55"; }
+.icon-arrow-drop-up-line:before { content: "\ea49"; }
+.icon-arrow-drop-right-line:before { content: "\ea47"; }
+.icon-arrow-drop-down-line:before { content: "\ea43"; }
+.icon-arrow-drop-left-line:before { content: "\ea45"; }
+.icon-arrow-up-s-fill:before { content: "\ea66"; }
+.icon-arrow-down-s-fill:before { content: "\ea40"; }
+.icon-arrow-right-s-fill:before { content: "\ea5e"; }
+.icon-arrow-left-s-fill:before { content: "\ea54"; }
+.icon-arrow-drop-up-fill:before { content: "\ea48"; }
+.icon-arrow-drop-right-fill:before { content: "\ea46"; }
+.icon-arrow-drop-down-fill:before { content: "\ea42"; }
+.icon-arrow-drop-left-fill:before { content: "\ea44"; }
+.icon-download-line:before { content: "\ebe3"; }
+.icon-refresh-line:before { content: "\eefa"; }
+.icon-delete-bin-line:before { content: "\ebc5"; }
+.icon-delete-bin-2-line:before { content: "\ebb9"; }
+.icon-eye-line:before { content: "\ec2a"; }
+.icon-eye-fill:before { content: "\ec29"; }
+.icon-share-line:before { content: "\ef77"; }
+.icon-user-line:before { content: "\f085"; }
+.icon-file-copy-line:before { content: "\ec48"; }
+.icon-list-check-2:before { content: "\ed9e"; }
+.icon-attachment-2:before { content: "\ea71"; }
+.icon-double-quotes-r:before { content: "\ebdb"; }
+.icon-image-2-line:before { content: "\ed63"; }
+.icon-checkbox-blank-line:before { content: "\eb38"; }
+.icon-checkbox-multiple-blank-line:before { content: "\eb40"; }
+.icon-star-line:before { content: "\efe6"; }
+.icon-star-line1:after { content: "\efe6"; }
+.icon-star-fill:before { content: "\efe1"; }
+.icon-star-s-line:before { content: "\efe8"; }
+.icon-star-s-fill:before { content: "\efe7"; }
+.icon-star-half-line:before { content: "\efe3"; }
+.icon-star-half-fill:before { content: "\efe2"; }
+.icon-star-half-s-line:before { content: "\efe5"; }
+.icon-star-half-s-fill:before { content: "\efe4"; }
+.icon-restart-line:before { content: "\ef0a"; }
+.icon-settings-5-line:before { content: "\ef63"; }
+.icon-information-line:before { content: "\ed71"; }
+.icon-checkbox-blank-circle-line:before { content: "\eb36"; }
+.icon-checkbox-blank-circle-fill:before { content: "\eb35"; }
+.icon-heart-line:before { content: "\ed37"; }
+.icon-heart-fill:before { content: "\ed36"; }
+.icon-search-line:before { content: "\ef52"; }
+.icon-facebook:before { content: "\ec31"; }
+.icon-instagram:before { content: "\ed75"; }
+.icon-youtube:before { content: "\f0e0"; }
+.icon-twitter:before { content: "\f067"; }
+.icon-time-line:before { content: "\f040"; }
+.icon-file-3-line:before { content: "\ec3a"; }
+.icon-wallet-line:before { content: "\f0bf"; }
+.icon-truck-line:before { content: "\f05e"; }
+.icon-alert-line:before { content: "\ea1c"; }
+.icon-briefcase-2-line:before { content: "\eac6"; }
+.icon-profile-line:before { content: "\eecc"; }
+.icon-inbox-archive-line:before { content: "\ed67"; }

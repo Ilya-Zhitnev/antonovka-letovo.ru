@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="96044bc3-3109-4549-a1e7-d441a5009592" name="vwserv4.vowe.ru:1500" url="http://31.129.53.82">
+        <fileTransfer rootFolder="/www/antonovka.vwserv4.vowe.ru" host="31.129.53.82" port="21">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

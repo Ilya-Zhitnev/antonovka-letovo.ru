@@ -1,0 +1,33 @@
+.main-header a{color: black!important;}
+.main-header a i, .main-header a span{color: black!important;}
+.transparent-header .header.type1 .main-header .icons .icon:before{color:black;}
+.header.type1 .main-header .menu-btn .icon:before{color:black!important;}
+.transparent-header .header.type1 .main-header .contacts .phone .current i:before{color:black!important;}
+.team-section .section-name .all{font-size: 12px;line-height: 20px;font-weight: 700;letter-spacing: .08em;text-transform: uppercase;text-decoration: none; margin-left: 24px; color: #8f8f9d;}
+.team-section .section-name .all:hover {color: #24c;}
+.auth-popup{z-index:9999;}
+#top-menu-container .sub{width: 100%!important;}
+
+@media (min-width: 992px){
+.top-banners-section.type6 .big-banners{max-height: 90vh!important;}
+
+.top-banners-section.type6 .big-banners .item{height: 90vh!important;}
+
+}
+
+@media (max-width: 540px){
+
+.owl-stage-outer{
+	margin-top: -65px;
+}
+.team-section .section-name{
+	margin-bottom: 60px!important;
+}
+}
+.header.type9 .bottom-header .menu .menu-list-0>li>a
+{
+	padding: 12px 60px;
+}
+.header.type9 .main-header .logo .slogan{
+max-width:240px
+}

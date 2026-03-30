@@ -1,0 +1,28 @@
+<?php
+$CSolution = \Nextype\Prime\CSolution::getInstance();
+$arSocials = Array (
+    'SOCIALS_VK', 'SOCIALS_OK', 'SOCIALS_FACEBOOK', 'SOCIALS_TWITTER', 'SOCIALS_YOUTUBE', 'SOCIALS_INSTAGRAM',
+);
+$arResult = Array ();
+foreach ($arSocials as $key)
+{
+    if (isset($CSolution::$options[$key]) && !empty($CSolution::$options[$key]))
+    {
+        $arResult[] = Array (
+            'CLASS' => strtolower(str_replace("SOCIALS_", "", $key)),
+            'LINK' => $CSolution::$options[$key]
+        );
+    }
+}
+?>
+<? if (count($arResult) > 0): ?>
+<div class="socials">
+        <? foreach ($arResult as $arItem): ?>
+        <a href="<?=$arItem['LINK']?>" target="_blank" class="icon icon-<?=$arItem['CLASS']?>"></a>
+        <? endforeach; ?>
+</div>
+<? endif; ?>
+
+
+
+

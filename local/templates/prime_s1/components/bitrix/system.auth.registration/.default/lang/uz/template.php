@@ -1,0 +1,21 @@
+<?php
+$MESS['AUTH_REGISTER'] = 'Yangi foydalanuvchini ro\'yxatdan o\'tkazish uchun ma\'lumotlarni kiriting';
+$MESS['AUTH_NAME'] = 'Ismi';
+$MESS['AUTH_LAST_NAME'] = 'Eng ko\'p ishlatiladigan';
+$MESS['AUTH_LOGIN_MIN'] = 'Kirish (min.)';
+$MESS['AUTH_CONFIRM'] = 'Parolni takrorlang';
+$MESS['CAPTCHA_REGF_TITLE'] = 'Avtomatik ro\'yxatga olishni himoya qilish';
+$MESS['CAPTCHA_REGF_PROMT'] = 'Rasmdagi so\'zni kiriting';
+$MESS['AUTH_REQ'] = 'Majburiy joylar';
+$MESS['AUTH_AUTH'] = 'Avtorizatsiya';
+$MESS['AUTH_REGISTER_BTN'] = 'Ro\'yxatdan o\'tish';
+$MESS['AUTH_BOTTOM_TEXT'] = 'Agar siz allaqachon ro\'yxatdan <a href="#AUTH_URL#">o\'tgan bo\'lsangiz, tizimga kirishingiz mumkin </a>.';
+$MESS['AUTH_PASSWORD_REQ'] = 'Parolni o\'ylab ko\'ring';
+$MESS['AUTH_EMAIL_WILL_BE_SENT'] = 'E-mail shaklida ko\'rsatilgan ro\'yxatdan o\'tishni tasdiqlash uchun so\'rov yuboriladi.';
+$MESS['AUTH_EMAIL_SENT'] = 'E-mail shaklida ko\'rsatilgan elektron pochtaga ro\'yxatdan o\'tishni tasdiqlash haqida ma\'lumot berilgan xat yuborildi.';
+$MESS['AUTH_EMAIL'] = 'Elektron Pochta';
+$MESS['AUTH_SECURE_NOTE'] = 'Formani yuborishdan oldin parol brauzerda shifrlangan bo\'ladi. Bu parolni ochiq shaklda o\'tkazishdan qochadi.';
+$MESS['AUTH_NONSECURE_NOTE'] = 'Parol ochiq yuboriladi. Yuborishdan oldin parolni shifrlash uchun brauzerda JavaScript-ni yoqing.';
+$MESS['main_register_sms_code'] = 'SMS orqali tasdiqlash kodi:';
+$MESS['main_register_sms_send'] = 'Yuborish';
+$MESS['main_register_phone_number'] = 'Telefon raqami:';

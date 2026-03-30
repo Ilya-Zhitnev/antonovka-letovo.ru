@@ -1,0 +1,106 @@
+{
+    "assets": {
+        "css": [
+            "/vendor/bootstrap/bootstrap.css",
+            "/vendor/bootstrap/bootstrap-select.min.css",
+            "/vendor/lightbox/lightbox.min.css",
+            "/vendor/fonts/fonts.css",
+            "/vendor/icons/style.css",
+            "/vendor/scrollbar/jquery.scrollbar.css",
+            "/vendor/owl/owl.carousel.min.css",
+            "/vendor/fotorama/fotorama.css",
+            "/vendor/bootstrap-slider/bootstrap-slider.min.css",
+            "/style.css"
+        ],
+        "js": [
+            "/vendor/jquery/jquery.min.js",
+            "/vendor/jquery/jquery.inview.js",
+            "/vendor/bootstrap/popper.min.js",
+            "/vendor/bootstrap/bootstrap.min.js",
+            "/vendor/bootstrap/bootstrap-select.min.js",
+            "/vendor/bootstrap/i18n/defaults-ru_RU.min.js",
+            "/vendor/jquery/jquery.modal.js",
+            "/vendor/jquery/jquery.validate.min.js",
+            "/vendor/lightbox/lightbox.min.js",
+            "/vendor/jquery/jquery.cookie.js",
+            "/vendor/maskedinput/jquery.maskedinput.min.js",
+            "/vendor/scrollbar/jquery.scrollbar.min.js",
+            "/vendor/youtube-popup/youtube-popup.js",
+            "/vendor/owl/owl.carousel.min.js",
+            "/vendor/bitrix/forms.pro.js",
+            "/vendor/fotorama/fotorama.js",
+            "/vendor/jquery/jquery.lazy.min.js",
+            "/vendor/bootstrap-slider/bootstrap-slider.min.js",
+            "/vendor/clipboard/clipboard.min.js",
+            "/script.js",
+            "/custom.js"
+        ],
+        "less": [
+            "/less/elements.less",
+            "/less/template_styles.less",
+            "/less/mediaqueries.less",
+            "/less/custom.less"
+        ]
+    },
+    "customDirs": [
+        "/"
+    ],
+    "customPages": [],
+    "schemes": [
+        {
+            "color": "#2244CC"
+        },
+        {
+            "color": "#cc2233"
+        },
+        {
+            "color": "#cc1188"
+        },
+        {
+            "color": "#7722cc"
+        },
+        {
+            "color": "#4422cc"
+        },
+        {
+            "color": "#3366cc"
+        },
+        {
+            "color": "#9977cc"
+        },
+        {
+            "color": "#9977cc"
+        },
+        {
+            "color": "#2288cc"
+        },
+        {
+            "color": "#22aacc"
+        },
+        {
+            "color": "#00aaaa"
+        },
+        {
+            "color": "#11bb77"
+        },
+        {
+            "color": "#22bb22"
+        },
+        {
+            "color": "#77aa00"
+        },
+        {
+            "color": "#ee8800"
+        },
+        {
+            "color": "#ee5533"
+        },
+        {
+            "color": "#cc4400"
+        }
+        
+    ],
+    "presets": {}
+        
+    
+}

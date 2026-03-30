@@ -1,0 +1,60 @@
+<?
+$aMenuLinks = Array(
+	Array(
+		"Официальная информация", 
+		"/personal/info/", 
+		Array(), 
+		Array(), 
+		"CSite::InGroup(array(6))" 
+	),
+	Array(
+		"Собрания", 
+		"/personal/meetings/", 
+		Array(), 
+		Array(), 
+		"CSite::InGroup(array(6))" 
+	),
+	Array(
+		"Заказать пропуск", 
+		"/personal/pass/", 
+		Array(), 
+		Array(), 
+		"CSite::InGroup(array(6))" 
+	),
+	Array(
+		"Опросы", 
+		"/personal/polls/", 
+		Array(), 
+		Array(), 
+		"CSite::InGroup(array(6))" 
+	),
+	Array(
+		"Видеонаблюдение", 
+		"/personal/video/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Обращение в Администрацию", 
+		"/personal/appeal/", 
+		Array(), 
+		Array(), 
+		"CSite::InGroup(array(6))" 
+	),
+	Array(
+		"Профиль пользователя", 
+		"/personal/me/index.php", 
+		Array(), 
+		Array(), 
+		"\$GLOBALS['USER']->IsAuthorized()" 
+	),
+	Array(
+		"Выход", 
+		"?logout=yes", 
+		Array(), 
+		Array(), 
+		"\$GLOBALS['USER']->IsAuthorized()" 
+	)
+);
+?>

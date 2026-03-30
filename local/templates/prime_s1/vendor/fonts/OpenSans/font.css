@@ -1,0 +1,55 @@
+@font-face {
+    font-family: "Open Sans";
+    font-display: block;
+    font-style: normal;
+    font-weight: 400;
+    src: local('Open Sans'),
+         local('OpenSans'),
+         url("OpenSansRegular/OpenSansRegular.woff2") format("woff2"),
+         url("OpenSansRegular/OpenSansRegular.woff") format("woff"),
+         url("OpenSansRegular/OpenSansRegular.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Open Sans";
+    font-display: block;
+    font-style: italic;
+    font-weight: 400;
+    src: local('Open Sans Italic'),
+         local('OpenSans-Italic'),
+         url("OpenSansItalic/OpenSansItalic.woff2") format("woff2"),
+         url("OpenSansItalic/OpenSansItalic.woff") format("woff"),
+         url("OpenSansItalic/OpenSansItalic.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Open Sans";
+    font-display: block;
+    font-style: normal;
+    font-weight: 300;
+    src: local('Open Sans Light'),
+         local('OpenSans-Light'),
+         url("OpenSansLight/OpenSansLight.woff2") format("woff2"),
+         url("OpenSansLight/OpenSansLight.woff") format("woff"),
+         url("OpenSansLight/OpenSansLight.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Open Sans";
+    font-display: block;
+    font-style: normal;
+    font-weight: 500;
+    src: local('Open Sans Semibold'),
+         local('OpenSans-Semibold'),
+         url("OpenSansSemiBold/OpenSansSemiBold.woff2") format("woff2"),
+         url("OpenSansSemiBold/OpenSansSemiBold.woff") format("woff"),
+         url("OpenSansSemiBold/OpenSansSemiBold.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Open Sans";
+    font-display: block;
+    font-style: normal;
+    font-weight: 700;
+    src: local('Open Sans Bold'),
+         local('OpenSans-Bold'),
+         url("OpenSansBold/OpenSansBold.woff2") format("woff2"),
+         url("OpenSansBold/OpenSansBold.woff") format("woff"),
+         url("OpenSansBold/OpenSansBold.ttf") format("truetype");
+}

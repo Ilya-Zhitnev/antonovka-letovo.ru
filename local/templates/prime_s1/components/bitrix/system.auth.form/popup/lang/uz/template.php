@@ -1,0 +1,25 @@
+<?php
+$MESS['AUTH_LOGIN_BUTTON'] = 'Kirish';
+$MESS['AUTH_LOGIN'] = 'Elektron pochta';
+$MESS['AUTH_PASSWORD'] = 'Parol';
+$MESS['AUTH_REMEMBER_ME'] = 'Bu kompyuterda meni eslab';
+$MESS['AUTH_FORGOT_PASSWORD_2'] = 'Parolni unutdingizmi?';
+$MESS['AUTH_REGISTER'] = 'Ro\'yxatdan o\'tish';
+$MESS['AUTH_LOGOUT_BUTTON'] = 'Chiqish';
+$MESS['AUTH_PROFILE'] = 'Shaxsiy kabinetga';
+$MESS['AUTH_A_INTERNAL'] = 'Ichki avtorizatsiya';
+$MESS['AUTH_A_OPENID'] = 'OpenID';
+$MESS['AUTH_OPENID'] = 'OpenID';
+$MESS['AUTH_A_LIVEID'] = 'LiveID';
+$MESS['AUTH_LIVEID_LOGIN'] = 'Kirish In';
+$MESS['AUTH_CAPTCHA_PROMT'] = 'Rasmdagi so\'zni kiriting';
+$MESS['AUTH_REMEMBER_SHORT'] = 'Meni eslab qolish';
+$MESS['socserv_as_user_form'] = 'Foydalanuvchi sifatida kirish:';
+$MESS['AUTH_SECURE_NOTE'] = 'Avtorizatsiya shaklini yuborishdan oldin parol brauzerda shifrlangan bo\'ladi. Bu parolni ochiq shaklda o\'tkazishdan qochadi.';
+$MESS['AUTH_NONSECURE_NOTE'] = 'Parol ochiq yuboriladi. Yuborishdan oldin parolni shifrlash uchun brauzerda JavaScript-ni yoqing.';
+$MESS['auth_form_comp_otp'] = 'Bir martalik parol:';
+$MESS['auth_form_comp_otp_remember_title'] = 'Ushbu kompyuterda kodni eslab qoling';
+$MESS['auth_form_comp_otp_remember'] = 'Kodni eslab qoling';
+$MESS['auth_form_comp_auth'] = 'Avtorizatsiya';
+$MESS['auth_form_reg_and_forgot_text'] = 'Agar kirish imkoni bo\'lmasa, <a href="#FORGOT_PASSWORD_URL#">parolni qayta tiklashga harakat </a>qiling . Saytda hisobingiz bo\'lmasa<a href="#REGISTER_URL#">, ro\'yxatdan o\'tishingiz mumkin </a>.';
+$MESS['authorized_text'] = 'Siz <a href="#PROFILE_URL#">#USER_NAME # nomi ostida avtorizatsiya </a>qilingan . Endi siz shaxsiy hisobingizga o\'tishingiz yoki ushbu Oynani yopishingiz mumkin.';

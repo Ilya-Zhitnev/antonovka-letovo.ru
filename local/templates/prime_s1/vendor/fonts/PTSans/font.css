@@ -1,0 +1,33 @@
+@font-face {
+    font-family: "PTSans";
+    font-display: block;
+    font-style: normal;
+    font-weight: 400;
+    src: local('PTSans'),
+         local('PTSans-Regular'),
+         url("PTSansRegular/PTSansRegular.woff2") format("woff2"),
+         url("PTSansRegular/PTSansRegular.woff") format("woff"),
+         url("PTSansRegular/PTSansRegular.ttf") format("truetype");
+}
+@font-face {
+    font-family: "PTSans";
+    font-display: block;
+    font-style: italic;
+    font-weight: 400;
+    src: local('PTSans Italic'),
+         local('PTSans-Italic'),
+         url("PTSansItalic/PTSansItalic.woff2") format("woff2"),
+         url("PTSansItalic/PTSansItalic.woff") format("woff"),
+         url("PTSansItalic/PTSansItalic.ttf") format("truetype");
+}
+@font-face {
+    font-family: "PTSans";
+    font-display: block;
+    font-style: normal;
+    font-weight: 700;
+    src: local('PTSans Bold'),
+         local('PTSans-Bold'),
+         url("PTSansBold/PTSansBold.woff2") format("woff2"),
+         url("PTSansBold/PTSansBold.woff") format("woff"),
+         url("PTSansBold/PTSansBold.ttf") format("truetype");
+}

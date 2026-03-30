@@ -1,0 +1,1 @@
+<div class="image" style="background-image: url('<?=SITE_TEMPLATE_PATH?>/images/questions.png')"></div>

@@ -1,0 +1,21 @@
+<?php
+$MESS['AUTH_REGISTER'] = 'Жа?а пайдаланушыны тіркеу ?шін деректерді енгізі?із';
+$MESS['AUTH_NAME'] = 'Аты';
+$MESS['AUTH_LAST_NAME'] = 'Тегі';
+$MESS['AUTH_LOGIN_MIN'] = 'Логин (мин. 3 та?ба)';
+$MESS['AUTH_CONFIRM'] = 'Парольді ?айтала?ыз';
+$MESS['CAPTCHA_REGF_TITLE'] = 'Автоматты тіркеуден ?ор?ау';
+$MESS['CAPTCHA_REGF_PROMT'] = 'Суретте с?зді енгізі?із';
+$MESS['AUTH_REQ'] = 'Міндетті ?рістер';
+$MESS['AUTH_AUTH'] = 'Авторизация';
+$MESS['AUTH_REGISTER_BTN'] = 'Тіркеу';
+$MESS['AUTH_BOTTOM_TEXT'] = 'Егер сіз тіркелген болса?ыз<a href="#AUTH_URL#">, авторлана аласыз </a>.';
+$MESS['AUTH_PASSWORD_REQ'] = '??пия с?зді ойлап табы?ыз';
+$MESS['AUTH_EMAIL_WILL_BE_SENT'] = 'E-mail нысанында к?рсетілген тіркеу растамасына с?раныс келеді.';
+$MESS['AUTH_EMAIL_SENT'] = 'К?рсетілген e-mail нысанында тіркеуді растау туралы а?параты бар хат жіберілді.';
+$MESS['AUTH_EMAIL'] = 'E-Mail';
+$MESS['AUTH_SECURE_NOTE'] = 'Нысанды жібермес б?рын ??пия с?з браузерде шифрланады. Б?л ??пия с?зді ашы? т?рде жіберуге жол бермеуге м?мкіндік береді.';
+$MESS['AUTH_NONSECURE_NOTE'] = '??пия с?з ашы? т?рде жіберіледі. Жіберу алдында ??пия с?зді шифрлау ?шін браузерде JavaScript ?осы?ыз.';
+$MESS['main_register_sms_code'] = 'СМС-тен растау коды:';
+$MESS['main_register_sms_send'] = 'Жіберу';
+$MESS['main_register_phone_number'] = 'Телефон н?мірі:';

@@ -1,0 +1,21 @@
+<?php
+$MESS['AUTH_REGISTER'] = 'Введіть дані для реєстрації нового користувача';
+$MESS['AUTH_NAME'] = 'Ім\'я';
+$MESS['AUTH_LAST_NAME'] = 'Прізвище';
+$MESS['AUTH_LOGIN_MIN'] = 'Логін (хв. 3 символи)';
+$MESS['AUTH_CONFIRM'] = 'Повторіть пароль';
+$MESS['CAPTCHA_REGF_TITLE'] = 'Захист від автоматичної реєстрації';
+$MESS['CAPTCHA_REGF_PROMT'] = 'Введіть слово на зображенні';
+$MESS['AUTH_REQ'] = 'Обов\'язкові поля';
+$MESS['AUTH_AUTH'] = 'Авторизація';
+$MESS['AUTH_REGISTER_BTN'] = 'Реєстрація';
+$MESS['AUTH_BOTTOM_TEXT'] = 'Якщо ви вже зареєстровані, то можете <a href="#AUTH_URL#">авторизувати</a>.';
+$MESS['AUTH_PASSWORD_REQ'] = 'Придумайте пароль';
+$MESS['AUTH_EMAIL_WILL_BE_SENT'] = 'На вказаний у формі e-mail прийде запит на підтвердження реєстрації.';
+$MESS['AUTH_EMAIL_SENT'] = 'На вказаний у формі e-mail було вислано лист з інформацією про підтвердження реєстрації.';
+$MESS['AUTH_EMAIL'] = 'E-Mail';
+$MESS['AUTH_SECURE_NOTE'] = 'Перед відправкою форми пароль буде зашифрований в браузері. Це дозволить уникнути передачі пароля у відкритому вигляді.';
+$MESS['AUTH_NONSECURE_NOTE'] = 'Пароль буде відправлений у відкритому вигляді. Увімкніть JavaScript в браузері, щоб зашифрувати пароль перед відправкою.';
+$MESS['main_register_sms_code'] = 'Код підтвердження з СМС:';
+$MESS['main_register_sms_send'] = 'Відправивши';
+$MESS['main_register_phone_number'] = 'Номер телефону:';

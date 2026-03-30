@@ -1,0 +1,21 @@
+<?php
+$MESS['AUTH_REGISTER'] = 'Enter data for registering a new user';
+$MESS['AUTH_NAME'] = 'Name';
+$MESS['AUTH_LAST_NAME'] = 'Surname';
+$MESS['AUTH_LOGIN_MIN'] = 'Login (min. 3 characters)';
+$MESS['AUTH_CONFIRM'] = 'Repeat the password';
+$MESS['CAPTCHA_REGF_TITLE'] = 'Protection against automatic registration';
+$MESS['CAPTCHA_REGF_PROMT'] = 'Enter a word in the picture';
+$MESS['AUTH_REQ'] = 'Required field';
+$MESS['AUTH_AUTH'] = 'Authorization';
+$MESS['AUTH_REGISTER_BTN'] = 'Registration';
+$MESS['AUTH_BOTTOM_TEXT'] = 'If you are already registered, you can <a href="#AUTH_URL#">log </a>in .';
+$MESS['AUTH_PASSWORD_REQ'] = 'Create a password';
+$MESS['AUTH_EMAIL_WILL_BE_SENT'] = 'A request for confirmation of registration will be sent to the e-mail specified in the form.';
+$MESS['AUTH_EMAIL_SENT'] = 'A letter with information about registration confirmation was sent to the e-mail specified in the form.';
+$MESS['AUTH_EMAIL'] = 'E-Mail';
+$MESS['AUTH_SECURE_NOTE'] = 'Before submitting the form, the password will be encrypted in the browser. This will avoid sending the password in plain text.';
+$MESS['AUTH_NONSECURE_NOTE'] = 'The password will be sent in plain text. Enable JavaScript in your browser to encrypt your password before sending it.';
+$MESS['main_register_sms_code'] = 'Confirmation code from SMS:';
+$MESS['main_register_sms_send'] = 'Send';
+$MESS['main_register_phone_number'] = 'Phone number:';

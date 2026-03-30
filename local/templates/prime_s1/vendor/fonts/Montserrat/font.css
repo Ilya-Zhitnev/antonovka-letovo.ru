@@ -1,0 +1,33 @@
+@font-face {
+    font-family: "Montserrat";
+    font-display: block;
+    font-style: normal;
+    font-weight: 400;
+    src: local('Montserrat'),
+         local('Montserrat-Regular'),
+         url("MontserratRegular/montserrat-regular.woff2") format("woff2"),
+         url("MontserratRegular/montserrat-regular.woff") format("woff"),
+         url("MontserratRegular/montserrat-regular.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Montserrat";
+    font-display: block;
+    font-style: italic;
+    font-weight: 400;
+    src: local('Montserrat Italic'),
+         local('Montserrat-Italic'),
+         url("MontserratItalic/montserrat-italic.woff2") format("woff2"),
+         url("MontserratItalic/montserrat-italic.woff") format("woff"),
+         url("MontserratItalic/montserrat-italic.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Montserrat";
+    font-display: block;
+    font-style: normal;
+    font-weight: 700;
+    src: local('Montserrat Bold'),
+         local('Montserrat-Bold'),
+         url("MontserratBold/montserrat-bold.woff2") format("woff2"),
+         url("MontserratBold/montserrat-bold.woff") format("woff"),
+         url("MontserratBold/montserrat-bold.ttf") format("truetype");
+}
